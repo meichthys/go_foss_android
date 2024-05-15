@@ -129,7 +129,7 @@ Requires DAV Server ([Nextcloud](https://nextcloud.com/))
 
 <img src="https://github.com/Akylas/OSS-DocumentScanner/blob/master/App_Resources/documentscanner/Android/src/main/res/mipmap-xxhdpi/ic_launcher.png?raw=true" height="100px">
 
-![Last Commit](https://badgen.net/github/last-commit/com.akylas.documentscanner) ![License](https://badgen.net/github/license/com.akylas.documentscanner) ![Stars](https://badgen.net/github/stars/com.akylas.documentscanner) ![Release](https://badgen.net/github/release/com.akylas.documentscanner) ![Contributors](https://badgen.net/github/contributors/com.akylas.documentscanner) ![Open Issues](https://badgen.net/github/open-issues/com.akylas.documentscanner)
+![Last Commit](https://badgen.net/github/last-commit/Akylas/com.akylas.documentscanner) ![License](https://badgen.net/github/license/Akylas/com.akylas.documentscanner) ![Stars](https://badgen.net/github/stars/Akylas/com.akylas.documentscanner) ![Release](https://badgen.net/github/release/Akylas/com.akylas.documentscanner) ![Contributors](https://badgen.net/github/contributors/Akylas/com.akylas.documentscanner) ![Open Issues](https://badgen.net/github/open-issues/Akylas/com.akylas.documentscanner)
 
 📷🌐
 

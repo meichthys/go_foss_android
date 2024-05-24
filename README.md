@@ -197,7 +197,9 @@ So. Many. Features.
 
 ### [Keyboard: FUTO Keyboard](https://gitlab.futo.org/alex/latinime)
 
-📇
+<img src="https://gitlab.futo.org/alex/latinime/-/raw/master/java/res/mipmap-xxhdpi/ic_launcher_round.png?ref_type=heads" height="100px">
+
+🎤🌐
 
 ---
 

@@ -279,15 +279,16 @@ Requires Bitwarden Server Instance (See [Vaultwarden](https://github.com/dani-ga
 
 ---
 
-### [Podcasts/Audiobooks: AudioBookshelf](https://github.com/advplyr/audiobookshelf-app)
+### [Podcasts: AntennaPod](https://github.com/AntennaPod/AntennaPod)
 
-<img src="https://github.com/advplyr/audiobookshelf-app/blob/master/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png?raw=true" height="100px">
+<img src="https://github.com/AntennaPod/AntennaPod/blob/develop/ui/common/src/main/res/mipmap-xxhdpi/ic_launcher.png?raw=true" height="100px">
 
-![Last Commit](https://badgen.net/github/last-commit/advplyr/audiobookshelf-app) ![License](https://badgen.net/github/license/advplyr/audiobookshelf-app) ![Stars](https://badgen.net/github/stars/advplyr/audiobookshelf-app) ![Release](https://badgen.net/github/release/advplyr/audiobookshelf-app) ![Contributors](https://badgen.net/github/contributors/advplyr/audiobookshelf-app) ![Open Issues](https://badgen.net/github/open-issues/advplyr/audiobookshelf-app)
+![Last Commit](https://badgen.net/github/last-commit/AntennaPod/AntennaPod) ![License](https://badgen.net/github/license/AntennaPod/AntennaPod) ![Stars](https://badgen.net/github/stars/AntennaPod/AntennaPod) ![Release](https://badgen.net/github/release/AntennaPod/AntennaPod) ![Contributors](https://badgen.net/github/contributors/AntennaPod/AntennaPod) ![Open Issues](https://badgen.net/github/open-issues/AntennaPod/AntennaPod)
 
-🌐
+🌐🔔
 
-Requires [Audiobookshelf](https://github.com/advplyr/audiobookshelf) Server Instance<br /><br /><br />Non-Server Alternative: [Podverse](https://github.com/podverse/podverse-fdroid) |
+Can sync with [Nextcloud RePod](https://apps.nextcloud.com/apps/repod) via [GpodderSync](https://apps.nextcloud.com/apps/gpoddersync).
+Alternative: [AudioBookshelf](https://www.audiobookshelf.org/)
 
 ---
 

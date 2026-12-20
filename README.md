@@ -87,6 +87,18 @@ Currently No FOSS cameras support live/motion photos
 
 ---
 
+### [Chatbot: yoio](https://github.com/bitchballout/yoio-bot)
+
+<img src="https://github.com/bitchballout/yoio-bot/blob/main/icon.png?raw=true" height="100px">
+
+![Last Commit](https://badgen.net/github/last-commit/bitchballout/yoio-bot) ![License](https://badgen.net/github/license/bitchballout/yoio-bot) ![Stars](https://badgen.net/github/stars/bitchballout/yoio-bot) ![Release](https://badgen.net/github/release/bitchballout/yoio-bot) ![Contributors](https://badgen.net/github/contributors/bitchballout/yoio-bot) ![Open Issues](https://badgen.net/github/open-issues/bitchballout/yoio-bot)
+
+🌐
+
+Brazilian open-source chatbot (MIT), rule-based with no AI model. Its YIO-3 engine learns words and sentence structures from conversation. Website: https://yoio.is-a.bot
+
+---
+
 ### [Cloud Storage: Nextcloud](https://github.com/nextcloud/android)
 
 <img src="https://github.com/nextcloud/android/blob/master/app/src/main/ic_launcher-web-round.png?raw=true" height="100px">
